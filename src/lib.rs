@@ -1,3 +1,4 @@
+#![doc = include_str!("../README.md")]
 //! Health checks with failure limits and timeouts, driven by your clock.
 
 #[derive(Clone, Debug, PartialEq)]
